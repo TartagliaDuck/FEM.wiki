@@ -55,4 +55,4 @@ $$
 \inf_{0\neq q^h\in S^h_0}\sup_{0\neq v^h\in V^h_0} \left( \frac{b({\bf v^h},q^h)}{|{\bf v^h}|_1||q^h||_0 } \right)\geq \gamma,~~~~~ {\rm for ~~~~ all }~~~~q^h\in S^h_0 ~~~~(2.8)
 $$
 
-**Remark: ** LBB条件是非常重要的, 它与方程的div-stability息息相关, 它保证了当 $h\rightarrow 0$时, 离散格式的螺旋性(solenoidal, 其大概可以理解为无散度, $\nabla \cdot u =0$ )可以得到原函数的螺旋性. 因此我们需要选取合适的方法，使得离散形式的解确实是稳定收敛到真解的, 比如定义未知压力场和速度场的交错网格(staggered meshes).
+**Remark**:  LBB条件是非常重要的, 它与方程的div-stability息息相关, 它保证了当 $h\rightarrow 0$时, 离散格式的螺旋性(solenoidal, 其大概可以理解为无散度, $\nabla \cdot u =0$ )可以得到原函数的螺旋性. 因此我们需要选取合适的方法，使得离散形式的解确实是稳定收敛到真解的, 比如定义未知压力场和速度场的交错网格(staggered meshes).
